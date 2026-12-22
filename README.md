@@ -14,7 +14,18 @@ The app UI is in Indonesian. Code and docs are in English.
 Phase 0, a demand test. There is no app yet: a landing page with a waitlist and a round of
 interviews with sellers decide whether it gets built.
 
+## What is free and what is hosted
+
+The open source app runs one store on one WhatsApp number, with as many admins as the store
+needs: the shared inbox, orders, cash book and reports are all here. Running many stores
+from one account, hosting, official WhatsApp Business API and AI replies are part of the
+hosted service.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+Copyright (c) 2026 WeekndLabs. Licensed under the GNU Affero General Public License v3.0,
+see [LICENSE](LICENSE). If you run a modified OpenKas as a service for other people, you
+must publish your changes under the same licence.
+
+Contributions need a signed contributor licence agreement, see
+[CONTRIBUTING.md](CONTRIBUTING.md).
