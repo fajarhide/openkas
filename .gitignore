@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+data/
+.env*
+.superpowers/
+.DS_Store
+docs/private/
+docs/superpowers/
